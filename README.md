@@ -15,7 +15,7 @@
 
 <br/>
 
-## ✨ Creative Showcase
+<img src="./assets/title-showcase.svg" width="100%" alt="Creative Showcase"/>
 
 <p align="center">
   <img src="https://i.ibb.co/xSMNdsS0/36d241b696a2.png" width="30%" alt="Karya 1"/>
@@ -27,7 +27,7 @@
 
 <br/>
 
-## ⚡ Skill Matrix
+<img src="./assets/title-skills.svg" width="100%" alt="Skill Matrix"/>
 
 <p align="center">
   <img src="./skills.svg" width="100%" alt="UI/UX 90%, Multitasking 88%, Clean Architecture 85%, Code Optimization 82%, Problem Solving 80%"/>
@@ -35,7 +35,7 @@
 
 <br/>
 
-## 🧠 Tech Stack
+<img src="./assets/title-stack.svg" width="100%" alt="Tech Stack"/>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,flask,sqlite,js,html,css,git,vscode,github,linux&theme=dark&perline=5" alt="Tech stack"/>
@@ -45,31 +45,24 @@
 
 <br/>
 
-## 🎯 Active Missions
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">🏗️<br/><b>Architecture</b><br/><sub>Scalable Flask systems</sub></td>
-    <td align="center" width="50%">🎨<br/><b>UI / UX</b><br/><sub>Editor-as-identity design</sub></td>
-  </tr>
-  <tr>
-    <td align="center">🛡️<br/><b>Security</b><br/><sub>Cybersecurity self-study</sub></td>
-    <td align="center">🤝<br/><b>Mentoring</b><br/><sub>Sharing what I learn</sub></td>
-  </tr>
-</table>
-
-<br/>
-
-## 📊 Development Analytics
+<img src="./assets/title-missions.svg" width="100%" alt="Active Missions"/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=momonpxl&show_icons=true&hide_border=true&count_private=true&hide=issues&bg_color=0d1020&title_color=6cc7ff&text_color=c9d1e3&icon_color=ff7ab2" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=momonpxl&layout=compact&hide_border=true&langs_count=6&bg_color=0d1020&title_color=6cc7ff&text_color=c9d1e3" height="165" alt="Top languages"/>
+  <img src="./assets/missions-grid.svg" width="100%" alt="Architecture: scalable Flask systems. UI/UX: editor-as-identity design. Security: cybersecurity self-study. Mentoring: sharing what I learn."/>
 </p>
 
 <br/>
 
-## 💭 Developer Philosophy
+<img src="./assets/title-analytics.svg" width="100%" alt="Development Analytics"/>
+
+<p align="center">
+  <img src="./profile/stats.svg" height="165" alt="GitHub stats"/>
+  <img src="./profile/top-langs.svg" height="165" alt="Top languages"/>
+</p>
+
+<br/>
+
+<img src="./assets/title-philosophy.svg" width="100%" alt="Developer Philosophy"/>
 
 > *"Precision, discipline, and craft — building software that earns trust, one commit at a time."*
 
