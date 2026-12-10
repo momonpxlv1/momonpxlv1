@@ -15,7 +15,7 @@
 
 <br/>
 
-<img src="./assets/title-showcase.svg" width="100%" alt="Creative Showcase"/>
+<img src="title-showcase.svg" width="100%" alt="Creative Showcase"/>
 
 <p align="center">
   <img src="https://i.ibb.co/xSMNdsS0/36d241b696a2.png" width="30%" alt="Karya 1"/>
@@ -27,15 +27,15 @@
 
 <br/>
 
-<img src="./assets/title-skills.svg" width="100%" alt="Skill Matrix"/>
+<img src="title-skills.svg" width="100%" alt="Skill Matrix"/>
 
 <p align="center">
-  <img src="./skills.svg" width="100%" alt="UI/UX 90%, Multitasking 88%, Clean Architecture 85%, Code Optimization 82%, Problem Solving 80%"/>
+  <img src="skills.svg" width="100%" alt="UI/UX 90%, Multitasking 88%, Clean Architecture 85%, Code Optimization 82%, Problem Solving 80%"/>
 </p>
 
 <br/>
 
-<img src="./assets/title-stack.svg" width="100%" alt="Tech Stack"/>
+<img src="title-stack.svg" width="100%" alt="Tech Stack"/>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,flask,sqlite,js,html,css,git,vscode,github,linux&theme=dark&perline=5" alt="Tech stack"/>
@@ -45,24 +45,24 @@
 
 <br/>
 
-<img src="./assets/title-missions.svg" width="100%" alt="Active Missions"/>
+<img src="title-missions.svg" width="100%" alt="Active Missions"/>
 
 <p align="center">
-  <img src="./assets/missions-grid.svg" width="100%" alt="Architecture: scalable Flask systems. UI/UX: editor-as-identity design. Security: cybersecurity self-study. Mentoring: sharing what I learn."/>
+  <img src="missions-grid.svg" width="100%" alt="Architecture: scalable Flask systems. UI/UX: editor-as-identity design. Security: cybersecurity self-study. Mentoring: sharing what I learn."/>
 </p>
 
 <br/>
 
-<img src="./assets/title-analytics.svg" width="100%" alt="Development Analytics"/>
+<img src="title-analytics.svg" width="100%" alt="Development Analytics"/>
 
 <p align="center">
-  <img src="./profile/stats.svg" height="165" alt="GitHub stats"/>
-  <img src="./profile/top-langs.svg" height="165" alt="Top languages"/>
+  <img src="stats.svg" height="165" alt="GitHub stats"/>
+  <img src="top-langs.svg" height="165" alt="Top languages"/>
 </p>
 
 <br/>
 
-<img src="./assets/title-philosophy.svg" width="100%" alt="Developer Philosophy"/>
+<img src="title-philosophy.svg" width="100%" alt="Developer Philosophy"/>
 
 > *"Precision, discipline, and craft — building software that earns trust, one commit at a time."*
 
